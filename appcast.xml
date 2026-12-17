@@ -1,0 +1,19 @@
+<?xml version="1.0" standalone="yes"?><!-- sparkle-sign-warning:
+IMPORTANT: This file was signed by Sparkle. Any modifications to this file requires re-signing this file with generate_appcast or sign_update! The signed signature will be embedded at the end of this file.
+--><rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
+    <channel>
+        <title>В обход VPN</title>
+        <sparkle:bundleIdentifier>local.vpnbypass.desktop</sparkle:bundleIdentifier>
+        <item>
+            <title>0.3.0</title>
+            <pubDate>Thu, 17 Dec 2026 17:27:50 +0200</pubDate>
+            <sparkle:version>5</sparkle:version>
+            <sparkle:shortVersionString>0.3.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://github.com/askirilyuk-cell/vpn-bypass-releases/releases/download/v0.3.0/VPNBypass-0.3.0.zip" length="2824040" type="application/octet-stream" sparkle:edSignature="ZUVbRdQaCUPjY4fhVrErTRqbcdiZ9u/9J2qiwo7JgJUv+ppzi7EMSEelHWJJ53pEMvrz+iBgAGQ9kPPDQ80UDw=="></enclosure>
+        </item>
+    </channel>
+</rss><!-- sparkle-signatures:
+edSignature: +Z3Vg5t9BsU8hlIQBUjTiudKNKrYHz4L2/DF3ZjKB0cQ0REZnHRlHvhs3hkxTWkAlocqF6STNfknZfoPDalKCQ==
+length: 1154
+-->
