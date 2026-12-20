@@ -5,15 +5,15 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <title>В обход VPN</title>
         <sparkle:bundleIdentifier>local.vpnbypass.desktop</sparkle:bundleIdentifier>
         <item>
-            <title>0.4.1</title>
-            <pubDate>Sun, 20 Dec 2026 22:28:54 +0200</pubDate>
-            <sparkle:version>9</sparkle:version>
-            <sparkle:shortVersionString>0.4.1</sparkle:shortVersionString>
+            <title>0.4.2</title>
+            <pubDate>Sun, 20 Dec 2026 23:21:50 +0200</pubDate>
+            <sparkle:version>10</sparkle:version>
+            <sparkle:shortVersionString>0.4.2</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <enclosure url="https://github.com/askirilyuk-cell/vpn-bypass-releases/releases/download/v0.4.1/VPNBypass-0.4.1.zip" length="3265405" type="application/octet-stream" sparkle:edSignature="gCm9/+ar8gtWd8QePVXBUw579xAnKluZJf1SItpBtQU2T26LjIuu66d1At3MEG2cgVnsLSqtVx9gQGXhCJ7cDg=="></enclosure>
+            <enclosure url="https://github.com/askirilyuk-cell/vpn-bypass-releases/releases/download/v0.4.2/VPNBypass-0.4.2.zip" length="3341395" type="application/octet-stream" sparkle:edSignature="vCIXk+iRQowDJOz4fLiEbcJMvVNQt4JsylWfDl0DUm2CNQyE3YEbrJb19vxcVke9jnj7NzDlYMMEOHXcWcBqDw=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: MpHvgKyu6KEGLTLwuTx4BPBWLLj18ybgQtgObemoAMbq/kcwKTmjGBbcn+tFl96fwUwSNaEVVrvt8VJpDcDVDg==
-length: 1154
+edSignature: /RX5oliX6Qr135XqaHolbXL2EgjgMyFz9cQiFZm7v8zsOBUvT2cQ0NY53KnqWh9cQ657Fu5PUkeayyT7t1DmBQ==
+length: 1155
 -->
